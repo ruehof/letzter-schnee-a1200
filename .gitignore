@@ -1,0 +1,10 @@
+# third-party tools, see README
+/tools/vasm/
+/tools/venv/
+/tools/winuae/
+# generated
+/build/
+__pycache__/
+/musik_vorschau.wav
+# private notes (third-party video transcript)
+/Ideas.txt
