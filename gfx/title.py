@@ -36,7 +36,7 @@ def paint():
     img=sh(84,250,88,8,img); p=dict(F.fix('sugi',F.posed('sugi',i('idle0')),'idle0')); p.update(hy=40,ty=58,fl=5); img=fig(img,'sugi',p,84,250,2.0,key=(.1,.75,.35),dim=.42,rimd=(.80,.30,-.38),rs=.95)
     b=brush('最後の雪',34,5,vert=True)                                                                   # Schriftzug senkrecht
     def put(img,b,x,y,c,al=1.): h,w=b.shape; y0,x0=max(0,-y),0; b=b[y0:min(h,H-y),:min(w,W-x)]; y=max(0,y); a=b[...,None]*al; img[y:y+b.shape[0],x:x+b.shape[1]]=img[y:y+b.shape[0],x:x+b.shape[1]]*(1-a)+np.array(c)*a; return img
-    img=put(img,b,4,8,(12,8,14),.6); img=put(img,b,2,6,(246,240,228)); t=brush('LETZTER SCHNEE',20,8,T.FB,rough=.35); img=put(img,t,132,5,(14,10,16),.8); img=put(img,t,131,3,(250,244,232))
+    img=put(img,b,4,8,(12,8,14),.6); img=put(img,b,2,6,(246,240,228)); t=brush('LAST SNOW',20,8,T.FB,rough=.35); img=put(img,t,147,5,(14,10,16),.8); img=put(img,t,146,3,(250,244,232))
     r=np.random.default_rng(6)
     for _ in range(330):
         x,y=r.uniform(0,W),r.uniform(0,H); z=r.random()**3*2.1+.45; a=np.clip(z+.5-np.hypot((X-x)*.9+(Y-y)*.35,Y-y),0,1)[...,None]*r.uniform(.45,.95); img=img*(1-a)+np.array([252,250,250])*a

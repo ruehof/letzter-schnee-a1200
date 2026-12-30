@@ -1,4 +1,6 @@
-# LETZTER SCHNEE (最後の雪)
+# LAST SNOW (最後の雪)
+
+Die Texte im Spiel sind englisch. Version 1.0 hieß LETZTER SCHNEE und war deutsch.
 
 [English version](README.md)
 
@@ -11,7 +13,7 @@ HEBIZO im verschneiten Fischerdorf und ONIMARU nachts vor dem Spielhaus.
 Stimmung und Schauplätze lehnen sich an „Zatoichi – The Last“ (2010) an: Bambuswald, Schnee, Meer, dunkle Nächte. Figuren, Grafik,
 Musik und Geräusche sind eigene Schöpfungen; niemand ist einem Darsteller nachgebildet.
 
-**Starten:** WinUAE installieren und `start.bat` doppelklicken. Oder `LETZTER_SCHNEE.adf` in einen anderen Emulator bzw.
+**Starten:** WinUAE installieren und `start.bat` doppelklicken. Oder `LAST_SNOW.adf` in einen anderen Emulator bzw.
 auf eine Diskette übertragen; sie bootet von selbst.
 
 ## Steuerung
@@ -84,7 +86,7 @@ python build.py
 - `gfx/`: Python-Skripte für Grafik und Klang (nur auf dem PC). Nach Änderungen das jeweilige Skript starten, dann `build.py`
 - `tools/`: Emulator-Einstellungen und Testskripte (WinUAE in `tools/winuae` oder über die Variable `WINUAE`): `t4` Bühnen und Rasterzeit, `t9` Steuerung, `t10` Leiter, `t11` Zeit/Niederlage/Zweispieler/Vorführung, `t12` Zeitspitzen, `t13` Ton, `t14` Scrolltempo je Zeile
 
-Trackloader, Tastatur, Musikroutine und das Gerüst von Spielregeln und KI stammen aus dem Vorgängerprojekt FROSTFAUST und wurden angepasst.
+Trackloader, Tastatur, Musikroutine und das Gerüst von Spielregeln und KI stammen aus dem Vorgängerprojekt FROSTFIST und wurden angepasst.
 Grafik, Bildaufbau, Titel und Musik sind neu.
 
 ## Nicht geprüft

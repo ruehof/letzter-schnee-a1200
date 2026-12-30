@@ -1,4 +1,4 @@
-; Bootblock fuer LETZTER SCHNEE: braucht AGA und 2 MB Chip-RAM, laedt das Hauptprogramm nach $5000.
+; Bootblock fuer LAST SNOW: braucht AGA und 2 MB Chip-RAM, laedt das Hauptprogramm nach $5000.
 PROGRESS	macro
 		move.w	d2,$180(a6)
 		endm

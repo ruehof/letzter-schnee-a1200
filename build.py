@@ -1,4 +1,4 @@
-"""Baut LETZTER SCHNEE: Grafik (nur bei Bedarf) -> Assembler -> bootfaehige ADF."""
+"""Baut LAST SNOW: Grafik (nur bei Bedarf) -> Assembler -> bootfaehige ADF."""
 import subprocess, sys, os, struct, re, shutil
 R=os.path.dirname(os.path.abspath(__file__)); os.chdir(R); os.makedirs('build',exist_ok=True); PY=sys.executable; V=os.environ.get('VASM') or next((p for p in (os.path.join(R,'tools','vasm','vasmm68k_mot'+e) for e in ('.exe','')) if os.path.exists(p)),None) or shutil.which('vasmm68k_mot') or sys.exit('vasmm68k_mot fehlt / not found: put it into tools/vasm, PATH or $VASM'); TR=5632
 def run(*a):
@@ -23,6 +23,6 @@ for i in range(0,1024,4):
     if i!=4: s+=struct.unpack_from('>I',boot,i)[0]; s=(s&0xffffffff)+(s>>32)
 struct.pack_into('>I',boot,4,~s&0xffffffff); pad=lambda d:bytes(d)+bytes(-len(d)%TR)
 img=pad(boot)+pad(code)+open('build/disk.bin','rb').read(); assert len(img)<=901120,len(img)
-open('LETZTER_SCHNEE.adf','wb').write(img+bytes(901120-len(img))); print(f'Programm {len(code)} Bytes, {ct} Spuren; LETZTER_SCHNEE.adf fertig, {len(img)//1024} KB belegt')
+open('LAST_SNOW.adf','wb').write(img+bytes(901120-len(img))); print(f'Programm {len(code)} Bytes, {ct} Spuren; LAST_SNOW.adf fertig, {len(img)//1024} KB belegt')
 run(V,'-Ftest','-m68020','-quiet',f'-DCODETRACKS={ct}','-o','build/test.txt','src/main.s')
 open('build/main.sym','w').write('\n'.join(f'{m[1]} {int(m[2],16):x}' for m in re.finditer(r'^(\w+) (?:EXPR|LAB)[^=\n]*=0x([0-9a-f]+)',open('build/test.txt',errors='replace').read(),re.M))+'\n')

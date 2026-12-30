@@ -44,7 +44,7 @@ def syms():
     return s
 def boot(maxt=40):
     """startet, wartet bis das Hauptprogramm laeuft (CurCop gesetzt + VBI zaehlt)"""
-    start('a1200.uae','-s','floppy_speed=800','-s','floppy0='+os.path.join(R,'..','LETZTER_SCHNEE.adf')); warp(True); S=syms(); t=time.time()
+    start('a1200.uae','-s','floppy_speed=800','-s','floppy0='+os.path.join(R,'..','LAST_SNOW.adf')); warp(True); S=syms(); t=time.time()
     while time.time()-t<maxt:
         time.sleep(.5); m=mem(S['MusicOn'],2)
         if m==b'\0\1': warp(False); print('gebootet nach %.1fs'%(time.time()-t)); return S

@@ -1,5 +1,5 @@
 @echo off
-rem Start LETZTER SCHNEE in WinUAE (F12 = settings / Einstellungen, End+F12 = full screen / Vollbild)
+rem Start LAST SNOW in WinUAE (F12 = settings / Einstellungen, End+F12 = full screen / Vollbild)
 set "EXE=%~dp0tools\winuae\winuae64.exe"
 if not exist "%EXE%" set "EXE=%ProgramFiles%\WinUAE\winuae64.exe"
 if not exist "%EXE%" (
@@ -7,4 +7,4 @@ if not exist "%EXE%" (
   pause
   exit /b 1
 )
-start "" "%EXE%" -f "%~dp0tools\spielen.uae" -s "floppy0=%~dp0LETZTER_SCHNEE.adf" -s use_gui=no
+start "" "%EXE%" -f "%~dp0tools\spielen.uae" -s "floppy0=%~dp0LAST_SNOW.adf" -s use_gui=no

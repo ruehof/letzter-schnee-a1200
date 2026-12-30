@@ -1,4 +1,4 @@
-# LETZTER SCHNEE (最後の雪, "Last Snow")
+# LAST SNOW (最後の雪)
 
 [Deutsche Fassung](README.de.md)
 
@@ -10,12 +10,12 @@ A sword-fighting game in the spirit of "Street Fighter II" for the **Amiga 1200*
 
 MORI, a blind swordsman with a cane sword, faces KUROGANE in a bamboo grove, HEBIZO in a snowed-in fishing village and ONIMARU
 at night in front of a gambling house. The mood is inspired by the film "Zatoichi – The Last" (2010). Characters, graphics, music and
-sounds are original creations, and nobody is modelled after an actor. In-game text is German.
+sounds are original creations, and nobody is modelled after an actor. Version 1.0 was called LETZTER SCHNEE and had German text.
 
 ## Testers with a real A1200 wanted!
 
 So far the game has only been tested in the cycle-exact WinUAE emulator, never on real hardware. If you own an A1200, please try
-`LETZTER_SCHNEE.adf` and open an issue. Useful details:
+`LAST_SNOW.adf` and open an issue. Useful details:
 
 - Kickstart version, PAL or NTSC machine, accelerator or fast RAM, floppy drive or Gotek
 - Does it boot, and does it load all the way to the title screen?
@@ -47,7 +47,6 @@ Player 2: joystick in port 1, or **cursor keys**, **K** / **L**.
 | hold back | block |
 
 **ESC** returns to the title. Best of three rounds, 60 seconds each. A demo fight starts after 30 seconds on the title screen.
-Menu: EIN SPIELER = one player, ZWEI SPIELER = two players, ZUSCHAUEN = watch.
 
 ## What the hardware does
 

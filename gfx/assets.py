@@ -123,7 +123,7 @@ def main():
     D=bytearray(); D+=ext; D+=bytes(-len(D)%8); eq['O_EXT']=0
     eq['O_TXT']=len(D)
     from PIL import Image
-    TX=[('一本目','ERSTE RUNDE'),('二本目','ZWEITE RUNDE'),('三本目','LETZTE RUNDE'),('始め','KAMPF!'),('一刀両断','K.O.'),('時間切れ','ZEIT UM'),('勝負あり','SIEG'),('無念','NIEDERLAGE'),('相打ち','UNENTSCHIEDEN'),('雪の果て','DU HAST FRIEDEN GEFUNDEN')]
+    TX=[('一本目','FIRST ROUND'),('二本目','SECOND ROUND'),('三本目','FINAL ROUND'),('始め','FIGHT!'),('一刀両断','K.O.'),('時間切れ','TIME UP'),('勝負あり','VICTORY'),('無念','DEFEAT'),('相打ち','DRAW'),('雪の果て','YOU HAVE FOUND PEACE')]
     for k,(j,g) in enumerate(TX):
         im=np.zeros((40,256))
         for b,y in ((TT.brush(j,27,20+k,rough=.8),-4),(TT.brush(g,11,50+k,T.FB,rough=.0),25)):
